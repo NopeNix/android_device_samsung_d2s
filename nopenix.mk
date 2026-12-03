@@ -12,7 +12,7 @@
 #           (init.debug.rc and ro.debuggable gated off in device.mk/BoardConfig)
 
 NOPENIX_VARIANT ?= dev
-NOPENIX_VERSION := 13.0
+NOPENIX_VERSION := 13.1
 
 CR_VERSION := $(NOPENIX_VERSION)
 
